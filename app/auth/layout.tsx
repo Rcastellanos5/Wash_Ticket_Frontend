@@ -1,4 +1,6 @@
 import Logo from "@/ui/logo";
+import ToastNotification from "@/ui/ToastNotification";
+
 export default function AuthLayout({
   children,
 }: Readonly<{
@@ -23,7 +25,7 @@ export default function AuthLayout({
             </div>
         </div>
     </div>
-
+    <ToastNotification/>
 
    
     </>

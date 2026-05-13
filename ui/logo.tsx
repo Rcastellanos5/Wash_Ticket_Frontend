@@ -6,7 +6,7 @@ export default function Logo(){
             src="/logo2.png"
             alt="Logo" 
             width={400} 
-            height={600}
+            height={400}
             className="" 
             priority />
     )

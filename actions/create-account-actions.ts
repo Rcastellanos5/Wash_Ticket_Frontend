@@ -1,6 +1,6 @@
 "use server"
 
-import { ErrorResponseSchenma, RegisterSchema, succesSchema } from "@/src/schemas"
+import { ErrorResponseSchema, RegisterSchema, succesSchema } from "@/src/schemas"
 import { success } from "zod";
 
 //Tipo de estado de la accion
@@ -58,7 +58,7 @@ export type ActionStateType = {
     //Si el estado de la respuesta es 409 hay un error de conflicto (usuario ya existe)
     if (req.status === 409){
         //Llama el esquema de error
-        const {error}=ErrorResponseSchenma.parse(json)
+        const {error}=ErrorResponseSchema.parse(json)
        //Retorna el estado del formulario con el error
         return{
             errors:[error],
