@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 "use client"
 
 import { ForgotPasword } from "@/actions/forgot-password-action"
@@ -22,11 +23,19 @@ export default function ForgotPasswordForm() {
         }
         
     }, [state])
+=======
+
+
+export default function ForgotPasswordForm() {
+>>>>>>> ed4b12fbad876af03cee311861108ce1ce22500f
     return (
         <form 
             className=" mt-14 space-y-5"
             noValidate
+<<<<<<< HEAD
             action={dispatch}
+=======
+>>>>>>> ed4b12fbad876af03cee311861108ce1ce22500f
         >
             <div className="flex flex-col gap-2 mb-10">
                 <label
